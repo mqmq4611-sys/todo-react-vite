@@ -32,4 +32,4 @@ ToDo-застосунок, перенесений з HTML/JavaScript на React.
 
 Повторити тести (потрібні Python і Playwright): `npm run build`, `npm run preview`, потім в іншому терміналі `python tests/e2e.py`.
 ## Відео
-[Демонстрація роботи](docs/demo.mp4) — записано й озвучено мелодією за допомогою Claude.
+[Демонстрація роботи](docs/demo%281%29.mp4) — записано й озвучено мелодією за допомогою Claude.
